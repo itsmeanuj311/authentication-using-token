@@ -1,0 +1,22 @@
+{
+  "name": "package.json",
+  "version": "1.0.0",
+  "description": "Creating a basic express app for authentication in backend development",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "authentication-using-token"
+  },
+  "keywords": [
+    "Signup",
+    "Signin"
+  ],
+  "author": "Anuj Priyadarshi",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
